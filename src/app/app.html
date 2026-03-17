@@ -1,4 +1,4 @@
-<!-- Floating Navigation -->
+<!-- Menu de navegacion -->
 <nav class="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[90%] max-w-4xl">
   <div class="bg-[#191022]/80 backdrop-blur-lg border border-[#993df5]/20 rounded-full px-6 py-3 flex items-center justify-between shadow-2xl">
     <div class="flex items-center gap-2">
@@ -8,74 +8,19 @@
       <span class="font-bold tracking-tighter text-xl text-white">MAA</span>
     </div>
     <div class="hidden md:flex items-center gap-8 text-sm font-medium text-gray-300">
-      <a class="hover:text-[#993df5] transition-colors" href="#about">Sobre mí</a>
-      <a class="hover:text-[#993df5] transition-colors" href="#services">Servicios</a>
-      <a class="hover:text-[#993df5] transition-colors" href="#projects">Proyectos</a>
+      <a class="hover:text-[#993df5] transition-colors cursor-pointer" routerLink="/" fragment="about">Sobre mí</a>
+      <a class="hover:text-[#993df5] transition-colors cursor-pointer" routerLink="/servicios">Servicios</a>
+      <a class="hover:text-[#993df5] transition-colors" href="https://github.com/miguelprograma200?tab=repositories" target="_blank" rel="noopener noreferrer">Proyectos</a>
     </div>
-    <a class="bg-[#993df5] text-white px-5 py-2 rounded-full text-sm font-bold hover:scale-105 transition-transform" href="#contact">
+    <a class="bg-[#993df5] text-white px-5 py-2 rounded-full text-sm font-bold hover:scale-105 transition-transform cursor-pointer" routerLink="/" fragment="contact">
       Contratar
     </a>
   </div>
 </nav>
 
-<main>
-  <!-- Hero Section -->
-  <section class="relative min-h-screen flex flex-col justify-center px-6 lg:px-20 pt-20">
-    <div class="max-w-7xl mx-auto w-full grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-      <div class="lg:col-span-8 relative z-10">
-        <span class="text-[#993df5] font-bold tracking-[0.2em] uppercase text-sm mb-4 block">Desarrollador de software</span>
-        <h1 class="text-6xl md:text-8xl lg:text-9xl font-black leading-[0.9] tracking-tighter mb-8 text-white">
-          Miguel <br/> Alejandro
-        </h1>
-        <div class="flex flex-col md:flex-row gap-6 items-start md:items-center">
-          <p class="max-w-md text-slate-400 text-lg leading-relaxed">
-            Construyendo el futuro a través de sistemas robustos y arquitectura elegante. Soluciones que trascienden el código.
-          </p>
-          <div class="h-px w-20 bg-[#993df5]/50 hidden md:block"></div>
-          <a class="group flex items-center gap-3 font-bold text-lg text-white" href="#projects">
-            Ver Proyectos 
-            <span class="material-symbols-outlined group-hover:translate-x-2 transition-transform">arrow_forward</span>
-          </a>
-        </div>
-      </div>
-     <div class="lg:col-span-4 mt-12 lg:mt-0">
-   <div class="relative w-full aspect-square border border-[#993df5]/20 rounded-3xl overflow-hidden bg-[#1D1326] group">
-      <img src="images/foto.jpeg" 
-           class="w-full h-full object-cover transition-all duration-500 group-hover:scale-110">
-   </div>
-</div>
-    </div>
-  </section>
+<router-outlet></router-outlet>
 
-  <!-- SECCIÓN DE SERVICIOS (Resumida para el ejemplo) -->
-  <section id="services" class="py-20 px-6">
-     <h2 class="text-4xl font-bold text-center mb-10 text-white">Servicios & Skills</h2>
-     <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-7xl mx-auto">
-        <div class="p-8 bg-[#1D1326] border border-[#993df5]/10 rounded-2xl">
-           <span class="text-[#993df5] font-bold block mb-4">01 / BACKEND</span>
-           <h3 class="text-xl font-bold mb-2 text-white">Desarrollo Robusto</h3>
-           <p class="text-gray-400 text-sm"> Creación de sistemas de alta disponibilidad y lógica de servidor eficiente. Aplicación de lenguajes como C++, C# y Python para el desarrollo de APIs RESTful y el procesamiento de datos complejos siguiendo estándares industriales de calidad.</p>
-        </div>
-        <!-- Repetir para los otros servicios -->
-
-        <div class="p-8 bg-[#1D1326] border border-[#993df5]/10 rounded-2xl">
-           <span class="text-[#993df5] font-bold block mb-4">02 / Mobile & Web Apps</span>
-           <h3 class="text-xl font-bold mb-2 text-white">Interfaces Modernas y Multiplataforma</h3>
-           <p class="text-gray-400 text-sm">Construcción de soluciones integrales con Flutter para dispositivos móviles y desarrollo web ágil con Django, Flask y Tailwind CSS. Enfoque en el diseño de experiencias de usuario intuitivas, fluidas y totalmente responsivas.</p>
-        </div>
-
-
-        <div class="p-8 bg-[#1D1326] border border-[#993df5]/10 rounded-2xl">
-           <span class="text-[#993df5] font-bold block mb-4"> 03 / Infrastructure & Data</span>
-           <h3 class="text-xl font-bold mb-2 text-white">Gestión de Sistemas y Arquitectura</h3>
-           <p class="text-gray-400 text-sm">Administración técnica de bases de datos relacionales (MySQL) y NoSQL (MongoDB). Configuración de entornos profesionales en sistemas Linux (Kali, Ubuntu) y optimización de flujos de trabajo mediante Docker y control de versiones con Git.</p>
-        </div>
-
-     </div>
-  </section>
-</main>
-
-<!-- Footer Mejorado -->
+<!-- Footer de la página  -->
 <footer id="contact" class="relative pt-32 pb-10 px-6 lg:px-20 bg-[#191022] overflow-hidden">
   
   <!-- Decoración: Línea de luz superior con degradado -->
@@ -91,14 +36,14 @@
           <span class="text-[#993df5] italic">futuro</span>
         </h2>
         <p class="text-slate-400 text-lg max-w-sm mb-10">
-          Desarrolo full stack movil y web BACKEND robusto y pesado
+          Desarrollo full stack móvil y web, BACKEND robusto y pesado.
         </p>
         
         <!-- Enlaces de Contacto Rápidos -->
         <div class="space-y-6">
           <div class="group">
             <span class="text-xs font-bold text-[#993df5] uppercase tracking-widest block mb-1">Email</span>
-            <a href="mailto:hola@miguelalcendra.com" class="text-2xl text-white font-medium hover:text-[#993df5] transition-colors flex items-center gap-2">
+            <a href="mailto:miguel.alealcendra@gmail.com" class="text-2xl text-white font-medium hover:text-[#993df5] transition-colors flex items-center gap-2">
               muguel.alealcendra@gmail.com
               <span class="material-symbols-outlined text-sm opacity-0 group-hover:opacity-100 transition-all">north_east</span>
             </a>
@@ -131,7 +76,7 @@
             <p class="text-slate-400">Manejo lenguajes de programacion y frameworks como,python, C, C++, C# , manejo de bases de datos mysql y mongo db , react y flutter . Ayudo a convertir ideas complejas en productos digitales simples y potentes.</p>
           </div>
           
-          <a href="mailto:tuemail@gmail.com" class="mt-10 bg-[#993df5] text-white py-4 px-8 rounded-2xl font-bold flex items-center justify-center gap-3 hover:bg-[#822cd6] transition-all shadow-xl shadow-[#993df5]/20">
+          <a href="mailto:miguel.alealcendra@gmail.com" class="mt-10 bg-[#993df5] text-white py-4 px-8 rounded-2xl font-bold flex items-center justify-center gap-3 hover:bg-[#822cd6] transition-all shadow-xl shadow-[#993df5]/20">
             Envíame un mensaje
             <span class="material-symbols-outlined">send</span>
           </a>
